@@ -5,7 +5,7 @@ Official code for the ASILOMAR 2026 paper:
 > **Active Speaker Detection in Crowded Collaborative Classroom Environments**<br>
 > Sebastian Janampa, Wenjing Shi, Sylvia Celedon-Pattichis, Marios Pattichis<br>
 > *Asilomar Conference on Signals, Systems, and Computers, 2026* (to appear)<br>
-> [[paper]](TODO) [[weights]](https://github.com/SebastianJanampa/LRX-ASD/releases/tag/models_weight)
+> [[paper]](https://arxiv.org/abs/2612.11818) [[weights]](https://github.com/SebastianJanampa/LRX-ASD/releases/tag/models_weight)
 
 Active speaker detection (ASD) decides, for every frame of a face track, whether
 that person is speaking. It is very hard in real collaborative classrooms: 4–5
